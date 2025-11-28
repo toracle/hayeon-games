@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+
+  <body>
+    <script src="https://unpkg.com/@strudel/embed@latest"></script>
+    <strudel-repl>  
+      let drum = sound(" bd bd hh*4 bd ")._punchcard().color("cyan");
+
+      let bass = note("c - d <c g> e - c c").sound("triangle metal")._punchcard();
+
+      let melody = note("<b[g a] f a g>").sound("piano")._punchcard();
+      
+      stack(
+        drum,
+        bass,
+        melody
+      )._punchcard();
+    </strudel-repl>
+  </body>
+</html>
